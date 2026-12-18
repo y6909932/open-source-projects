@@ -1,0 +1,118 @@
+schema_version: "1.0"
+record_type: open_source_project
+title: "2026-12-18 AI 短剧生产流水线 OnlyShot"
+title_zh: "AI 短剧生产流水线 OnlyShot"
+project_name: OnlyShot
+source_repository: "https://github.com/A-cat-with-carrots/OnlyShot"
+date_added: "2026-12-18"
+category: "AI工具"
+subcategories:
+  - "AI 短剧"
+  - "内容生成"
+  - "视频生产流水线"
+  - "Agent Skill"
+tags:
+  - AI
+  - Claude Code
+  - Skill
+  - 短剧
+  - 微短剧
+  - 剧本
+  - 分镜
+  - 分镜图
+  - 视频生成
+  - 自动初剪
+  - Dreamina
+  - 即梦
+  - Seedance
+  - Python
+
+description: >-
+  面向 Claude Code 的 AI 短剧生产 Skill。它把一句话题材想法拆解为市场情报、
+  剧本、分镜、分镜图、视频片段和自动初剪，并提供上线前检查清单。
+
+primary_use_cases:
+  - "从一句话想法搭建 AI 短剧生产流程"
+  - "生成短剧市场情报、IP 简报、故事架构和逐集剧本"
+  - "生成分镜表、分镜图 prompt 和视频 prompt"
+  - "先确认分镜图，再调用即梦生成视频片段"
+  - "将片段拼接为带字幕和 AI 标识的初剪"
+  - "在 Claude Code 中复用结构化短剧创作流程"
+
+capabilities:
+  - market_research_prompting
+  - story_and_script_generation
+  - storyboard_generation
+  - character_and_scene_bible_generation
+  - reference_image_generation
+  - keyframe_generation
+  - image_to_video
+  - frames_to_video
+  - multiframe_to_video
+  - multimodal_video_generation
+  - automatic_rough_cut
+  - subtitle_burning
+  - ai_content_labeling
+  - compliance_checklist
+  - failure_mode_handling
+  - dry_run_cost_estimation
+
+interfaces:
+  - Claude_Code_Skill
+  - Python_scripts
+  - Dreamina_CLI
+
+tech_stack:
+  - Python
+  - Claude Code
+  - Dreamina CLI
+  - FFmpeg
+  - libass
+
+platforms:
+  agent:
+    - Claude Code
+  operating_system:
+    - macOS
+    - Linux
+    - Windows_Git_Bash
+
+installation_options:
+  claude_code_global: "git clone https://github.com/A-cat-with-carrots/OnlyShot ~/.claude/skills/ai-short-drama"
+  claude_code_project: "git clone https://github.com/A-cat-with-carrots/OnlyShot .claude/skills/ai-short-drama"
+  dreamina_cli: "curl -fsSL https://jimeng.jianying.com/cli | bash && dreamina login"
+
+current_version: "0.7.0"
+license: MIT
+upstream_status: active
+verification:
+  level: documentation_review
+  local_install_tested: false
+  end_to_end_tested: false
+  checked_on: "2026-12-18"
+
+requirements:
+  - "需要 Claude Code"
+  - "脚本和初剪需要 Python 3.10+"
+  - "完整出图出片需要即梦 Dreamina CLI 并完成登录"
+  - "自动初剪需要带 libass 的 FFmpeg"
+  - "即梦生成会消耗积分，可能产生费用"
+
+limitations:
+  - "核心入口是 Claude Code Skill，不是独立桌面软件"
+  - "完整出片依赖即梦或其他外部图像/视频生成服务"
+  - "热点题材、积分价格、平台规则和合规要求会随时间变化"
+  - "自动生成内容仍需人工审核，发布前需要核对平台规则和版权授权"
+  - "本资料未完成本机端到端验证"
+
+retrieval_keywords:
+  - "AI 短剧流水线"
+  - "AI 微短剧"
+  - "Claude Code 短剧 Skill"
+  - "一句话生成短剧"
+  - "剧本到分镜到视频"
+  - "分镜图先于视频生成"
+  - "即梦 Dreamina"
+  - "Seedance"
+  - "AI 短剧自动初剪"
+  - "短剧上线合规"

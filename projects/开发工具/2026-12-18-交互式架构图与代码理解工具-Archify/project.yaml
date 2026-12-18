@@ -1,0 +1,127 @@
+schema_version: "1.0"
+record_type: open_source_project
+title: "2026-12-18 交互式架构图与代码理解工具 Archify"
+title_zh: "交互式架构图与代码理解工具 Archify"
+project_name: Archify
+source_repository: "https://github.com/tt-a1i/archify"
+source_website: "https://archify.si/"
+date_added: "2026-12-18"
+category: "开发工具"
+subcategories:
+  - "代码理解"
+  - "架构分析"
+  - "可视化"
+  - "技术文档"
+tags:
+  - AI
+  - Agent Skill
+  - 架构图
+  - 交互式可视化
+  - 代码分析
+  - 系统设计
+  - PR 讲解
+  - Story 讲解
+  - Explainer
+  - HTML
+  - JavaScript
+  - Claude Code
+  - Codex
+  - Cursor
+  - OpenCode
+
+description: >-
+  面向 AI Agent 的可视化解释 Skill，可把想法、计划、代码仓库或技术问题转成
+  可交互的架构图、流程图、一页式解答、Story 讲解和 PR walkthrough。
+
+primary_use_cases:
+  - "把代码仓库或系统设计转换成交互式架构图"
+  - "分析依赖环、模块耦合和复杂度热点"
+  - "把复杂技术问题整理成可分享的一页式 Explainer"
+  - "为 PR/MR 或系统流程制作可视化讲解"
+  - "在 Claude Code、Codex、Cursor 或 OpenCode 中生成可迭代的技术图"
+
+capabilities:
+  - text_to_diagram
+  - repository_architecture_mapping
+  - architecture_diagnosis
+  - dependency_cycle_analysis
+  - coupling_and_hotspot_analysis
+  - explainer_page_generation
+  - story_walkthrough
+  - pr_walkthrough
+  - diagram_validation
+  - source_linked_diagrams
+  - interactive_html_export
+  - image_export
+  - video_export
+  - theme_switching
+  - diagram_types_10
+
+interfaces:
+  - Agent_Skill
+  - CLI
+  - interactive_HTML_viewer
+  - DeepSeek_Harness_integration
+
+tech_stack:
+  - JavaScript
+  - Node.js
+  - HTML
+  - SVG
+  - JSON
+  - Agent Skills
+
+platforms:
+  agents:
+    - Claude Code
+    - Codex_CLI
+    - Cursor
+    - OpenCode
+    - GitHub_Copilot
+  output:
+    - HTML
+    - PNG
+    - WebP
+    - JPG
+    - WebM
+    - MP4
+    - PDF_print
+
+installation_options:
+  agent_prompt: "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt"
+  codex: "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent codex --global --copy --yes"
+  cursor: "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes"
+
+current_version: "3.3.5"
+license: Apache-2.0
+upstream_status: active
+verification:
+  level: documentation_review
+  local_install_tested: false
+  end_to_end_tested: false
+  checked_on: "2026-12-18"
+
+requirements:
+  - "需要通过 Agent Skill 或相关 Agent 集成使用"
+  - "本地运行需要 Node.js 18+"
+  - "不同 Agent、导出格式和 Story/PR 功能的具体要求以原项目文档为准"
+  - "第三方在线服务和付费计划由各自服务商提供，费用和条款另行核对"
+
+limitations:
+  - "图表和诊断结果是对输入内容的抽象，需要人工核对"
+  - "自动 Mermaid 解析、托管分享和所见即所得编辑不在当前范围内"
+  - "生成质量取决于输入描述、源码可读性、Agent 能力和校验结果"
+  - "本资料未完成本机安装和端到端生成验证"
+
+retrieval_keywords:
+  - "交互式架构图"
+  - "AI 画架构图"
+  - "代码库可视化"
+  - "仓库依赖分析"
+  - "架构诊断"
+  - "技术一页式解答"
+  - "Explainer"
+  - "PR 讲解图"
+  - "系统设计图"
+  - "Agent Skill 绘图"
+  - "Archify"
