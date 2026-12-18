@@ -1,0 +1,112 @@
+schema_version: "1.0"
+record_type: open_source_project
+title: "2026-12-18 自动剪辑项目 AutoClip"
+title_zh: "自动剪辑项目 AutoClip"
+project_name: AutoClip
+source_repository: "https://github.com/zhouxiaoka/autoclip"
+source_website: "https://autoclip.tv/"
+date_added: "2026-12-18"
+category: "视频处理"
+subcategories:
+  - "自动剪辑"
+  - "视频切片"
+  - "字幕生成"
+  - "内容再利用"
+tags:
+  - AI
+  - "长视频转短视频"
+  - podcast
+  - interview
+  - "直播回放"
+  - subtitles
+  - MCP
+  - CLI
+  - desktop
+  - local-first
+  - FFmpeg
+
+description: >-
+  本机优先的 AI 视频剪辑工具。可从视频链接、本地视频或直播回放中寻找高光片段，
+  自动取景、生成或烧录字幕，并准备封面、标题和发布文案。
+
+primary_use_cases:
+  - "把播客、访谈、课程和游戏直播回放切成短视频"
+  - "准备抖音、小红书、TikTok、YouTube Shorts、Instagram Reels 和 B 站内容"
+  - "通过 CLI 或 MCP 接入 AI Agent 视频处理流程"
+  - "在本机完成剪辑和渲染"
+
+capabilities:
+  - import_from_url
+  - import_local_video
+  - import_live_stream_replay
+  - highlight_detection
+  - speaker_reframing
+  - subtitle_generation_or_burning
+  - cover_generation
+  - title_and_post_copy_generation
+  - platform_adaptation
+  - desktop_app
+  - cli
+  - mcp_server
+
+interfaces:
+  - desktop
+  - CLI
+  - MCP
+  - Docker_Web
+
+tech_stack:
+  - Python
+  - React
+  - Tauri
+  - FastAPI
+  - FFmpeg
+  - yt-dlp
+  - Whisper
+  - FunASR
+
+platforms:
+  desktop:
+    - macOS
+    - Windows
+  output_platforms:
+    - 抖音
+    - 小红书
+    - TikTok
+    - YouTube Shorts
+    - Instagram Reels
+    - Bilibili
+
+installation_options:
+  macos_desktop: "brew install --cask autoclip"
+  mcp: "uvx autoclip-mcp"
+  source_docker: "git clone https://github.com/zhouxiaoka/autoclip.git && cd autoclip && docker compose up -d --build"
+
+license: MIT
+upstream_status: active
+verification:
+  level: documentation_review
+  local_install_tested: false
+  end_to_end_tested: false
+  checked_on: "2026-12-18"
+
+requirements:
+  - "CLI 和 MCP 方式需要 Python 3.10+"
+  - "需要 FFmpeg，具体安装方式以原项目文档为准"
+  - "部分云端分析、转录和图片生成能力可能需要用户自己的 API Key"
+
+limitations:
+  - "输出质量依赖视频类型、模型、字幕质量和平台设置"
+  - "云模型、云端语音识别和发布服务可能产生费用"
+  - "本资料未完成本机端到端验证"
+
+retrieval_keywords:
+  - "长视频自动剪辑"
+  - "播客切片"
+  - "访谈切片"
+  - "直播回放剪辑"
+  - "AI 视频编辑"
+  - "自动字幕"
+  - "视频转短视频"
+  - "MCP 视频工具"
+  - "本地视频处理"
